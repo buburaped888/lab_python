@@ -1,6 +1,6 @@
 from pathlib import Path
 base = Path(__file__).resolve().parent.parent
-log_path = base / 'txt' / 'activity_log.txt'
+log_path = base / 'writing-and-appending' /  'txt' / 'activity_log.txt'
 
 
 
